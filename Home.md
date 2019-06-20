@@ -31,4 +31,6 @@ Every permission packs should be categorized as follows:
 * [Admin](https://github.com/MineGlade/PermissionPacks/wiki/Admin)
 #### [> Plugin Packs](https://github.com/MineGlade/PermissionPacks/wiki/Plugin-Packs)
 * [WorldEdit](https://github.com/MineGlade/PermissionPacks/wiki/WorldEdit)
-##### [License](https://github.com/MineGlade/PermissionPacks/blob/master/LICENSE)
+
+***
+### [License](https://github.com/MineGlade/PermissionPacks/blob/master/LICENSE)
