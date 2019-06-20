@@ -1,16 +1,10 @@
 ### [> Home](https://github.com/MineGlade/PermissionPacks/wiki)
 ### [> Rank Packs](https://github.com/MineGlade/PermissionPacks/wiki/Rank-Packs)
 * [Basic](https://github.com/MineGlade/PermissionPacks/wiki/Basic)
-* [Novice]()
-* 
-* 
-* 
-<h3>Home</h3>
-<h3>Rank Packs</h3>
-<ul>
-  <li>Basic</li>
-  <li>Novice</li>
-  <li>Premium</li>
-  <li>Moderator</li>
-  <li>Admin</li>
-</ul>
+* [Novice](https://github.com/MineGlade/PermissionPacks/wiki/Novice)
+* [Premium](https://github.com/MineGlade/PermissionPacks/wiki/Permium)
+* [Moderator](https://github.com/MineGlade/PermissionPacks/wiki/Moderator)
+* [Admin](https://github.com/MineGlade/PermissionPacks/wiki/Admin)
+### [> Plugin Packs](https://github.com/MineGlade/PermissionPacks/wiki/Plugin-Packs)
+* [WorldEdit](https://github.com/MineGlade/PermissionPacks/wiki/WorldEdit)
+#### [License](https://github.com/MineGlade/PermissionPacks/blob/master/LICENSE)
