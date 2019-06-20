@@ -11,7 +11,7 @@ Every permission packs should be categorized as follows:
 * every permission node starts with `permpack.`
 * every sub-node tier will contain the children for the recursive subnodes (with the exception for rank pack sub-nodes) 
 * the first sub-node should always be the plugin this permission pack is meant for. (`permpack.worldedit`)
-* for every plugin there should be a preset for `...basic`, `...novice`, `...premium`, `...moderator`, and `...admin```.
+* for every plugin there should be a preset for `...basic`, `...novice`, `...premium`, `...moderator`, and `...admin`.
 * level-2 sub-nodes for each plugin will be categorized for what they are used for. (`permpack.worldedit.navigation`)
 
 ## Submission Guide
