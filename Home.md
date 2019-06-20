@@ -27,7 +27,7 @@ Every permission pack should be categorized as follows:
 * [Novice](https://github.com/MineGlade/PermissionPacks/wiki/Novice)
 * [Premium](https://github.com/MineGlade/PermissionPacks/wiki/Permium)
 * [Moderator](https://github.com/MineGlade/PermissionPacks/wiki/Moderator)
-* [Admin](https://github.com/MineGlade/PermissionPacks/wiki/Admin)
+* [Admin](https://github.com/MineGlade/PermissionPacks/wiki/Admin)<br>
 [Plugin Packs](https://github.com/MineGlade/PermissionPacks/wiki/Plugin-Packs)<br>
 * [WorldEdit](https://github.com/MineGlade/PermissionPacks/wiki/WorldEdit)
 
