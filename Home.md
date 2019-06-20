@@ -6,7 +6,7 @@ Permission Packs is a plugin meant to save people a lot of time on server setup.
 
 ## Hierarchy
 There is a set Hierarchy that every permission pack will follow.
-Every permission packs should be categorized as follows:
+Every permission pack should be categorized as follows:
 * every permission node starts with `permpack.`
 * every sub-node tier will contain the children for the recursive subnodes (with the exception for rank pack sub-nodes) 
 * the first sub-node should always be the plugin this permission pack is meant for. (`permpack.worldedit`)
