@@ -1,4 +1,3 @@
-# Permission Packs
 #### Permission Packs is an open-source Spigot project that does exactly what the title describes.
 ## Description
 By installing this plugin you get access to dozens of (very useful) permission preset packs.
