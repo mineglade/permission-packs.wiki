@@ -1,5 +1,5 @@
-### [Home](https://github.com/MineGlade/PermissionPacks/wiki)
-### [Rank Packs](https://github.com/MineGlade/PermissionPacks/wiki/Rank-Packs)
+#### [Home](https://github.com/MineGlade/PermissionPacks/wiki)
+#### [Rank Packs](https://github.com/MineGlade/PermissionPacks/wiki/Rank-Packs)
 * [Basic](https://github.com/MineGlade/PermissionPacks/wiki/Basic)
 * [Novice]()
 * 
