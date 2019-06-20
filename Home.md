@@ -23,11 +23,11 @@ Every permission pack should be categorized as follows:
 ## Pages
 ###### [Home](https://github.com/MineGlade/PermissionPacks/wiki)
 ###### [Rank Packs](https://github.com/MineGlade/PermissionPacks/wiki/Rank-Packs)
-* ####### [Basic](https://github.com/MineGlade/PermissionPacks/wiki/Basic)
-* ####### [Novice](https://github.com/MineGlade/PermissionPacks/wiki/Novice)
-* ####### [Premium](https://github.com/MineGlade/PermissionPacks/wiki/Permium)
-* ####### [Moderator](https://github.com/MineGlade/PermissionPacks/wiki/Moderator)
-* ####### [Admin](https://github.com/MineGlade/PermissionPacks/wiki/Admin)
+* [Basic](https://github.com/MineGlade/PermissionPacks/wiki/Basic)
+* [Novice](https://github.com/MineGlade/PermissionPacks/wiki/Novice)
+* [Premium](https://github.com/MineGlade/PermissionPacks/wiki/Permium)
+* [Moderator](https://github.com/MineGlade/PermissionPacks/wiki/Moderator)
+* [Admin](https://github.com/MineGlade/PermissionPacks/wiki/Admin)
 ###### [Plugin Packs](https://github.com/MineGlade/PermissionPacks/wiki/Plugin-Packs)
 * [WorldEdit](https://github.com/MineGlade/PermissionPacks/wiki/WorldEdit)
 
